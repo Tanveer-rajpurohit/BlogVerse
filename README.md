@@ -4,7 +4,7 @@ BlogVerse is a complete, feature-rich blog platform built with the MERN stack (M
 
 This project demonstrates a full-stack application architecture, including user authentication with JWT, RESTful API design, file uploads, and a dynamic frontend built with React and Tailwind CSS.
 
-![BlogVerse Screenshot]([https://placehold.co/800x400/6366f1/ffffff?text=BlogVerse+UI+Screenshot](https://raw.githubusercontent.com/Tanveer-rajpurohit/BlogVerse/refs/heads/main/screenshot/home1.png))
+![BlogVerse Homepage](./screenshot/home1.png)
 
 ---
 
